@@ -18,7 +18,7 @@
 
     <!-- Quarkus 3.40 is the current LTS stream. Pinned on purpose: see docs/decisiones. -->
     <quarkus.platform.group-id>io.quarkus.platform</quarkus.platform.group-id>
-    <quarkus.platform.version>3.40.1.2</quarkus.platform.version>
+    <quarkus.platform.version>3.40.2.1</quarkus.platform.version>
 
     <archunit.version>1.5.1</archunit.version>
     <bouncycastle.version>1.87</bouncycastle.version>
